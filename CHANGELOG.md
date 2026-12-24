@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.10.1 — 2026-12-24
+
+### Dependencies
+
+- Updated Go and npm packages to their latest minor and patch versions, including SQLite, the OpenID Connect library and Shoutrrr, which sends reminders.
+- Fixes known vulnerabilities in the frontend build tools (Vite, cross-spawn and minimatch).
+
+### Upgrading
+
+Nothing to do.
+
 ## v0.10.0 — 2026-11-21
 
 ### Forms
